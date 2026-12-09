@@ -35,6 +35,7 @@ Say which period you took in the note's header, and ask only if the repository g
 
 ## 4. Deliver
 
-- Make it an artifact the user can share: a folder of its own in `$SQUADRON_ARTIFACTS` (Squadron) holding `index.html`, a clean single page with the header, the sections and the checks, readable on a phone, with light and dark colors. When `$SQUADRON_ARTIFACTS` is not set, write `delivery-note-<date>.html` in the repository's root and say where.
+- Make it an artifact the user can share: a folder of its own in `$SQUADRON_ARTIFACTS` (Squadron) holding `index.html`, made from `template.html` in this skill's folder so that every note looks the same. Copy it, then fill `{{project}}`, `{{period}}`, `{{environment}}` and `{{date}}` (drop the environment and its `·` when unknown); repeat the `<li>` of a section once per line, with its ticket key in the `key` span or without the span when there is none; drop a section that has nothing; keep the CSS as it is. For a note in English, set `lang="en"` and use the headings New, Improved, Fixed, To test and the title "Delivery note".
+- When `$SQUADRON_ARTIFACTS` is not set, write `delivery-note-<date>.html` in the repository's root and say where.
 - Then give the same note in your reply inside a ```markdown block, ready to paste in an email or a ticket.
 - End with one line on what you could not check (for example tickets you could not read).
