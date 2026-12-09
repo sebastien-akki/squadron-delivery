@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Note de livraison · {{project}}</title>
+<style>
+:root { --bg: #ffffff; --text: #1d1d1f; --muted: #5f6368; --line: #e3e3e6; --chip: #f1f1f4; --accent: #2f6f5e; }
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #161618; --text: #ececef; --muted: #a1a1a8; --line: #2e2e33; --chip: #26262b; --accent: #7cc4ad; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 40px 20px 56px; }
+header { border-bottom: 1px solid var(--line); padding-bottom: 20px; }
+h1 { font-size: 26px; line-height: 1.25; margin: 0 0 6px; }
+.meta { margin: 0; color: var(--muted); font-size: 14px; }
+h2 { font-size: 18px; margin: 32px 0 10px; }
+ul, ol { margin: 0; padding-left: 22px; }
+li { margin: 6px 0; }
+.key { font: 12px/1 ui-monospace, SFMono-Regular, Menlo, monospace; color: var(--muted); background: var(--chip); border-radius: 4px; padding: 3px 6px; white-space: nowrap; }
+.checks li::marker { color: var(--accent); font-weight: 700; }
+@media print {
+  body { background: #fff; color: #000; }
+  main { padding: 0; }
+  .key { background: none; padding: 0; }
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Note de livraison · {{project}}</h1>
+<p class="meta">{{period}} · {{environment}} · {{date}}</p>
+</header>
+<section>
+<h2>Nouveautés</h2>
+<ul>
+<li>{{line}} <span class="key">{{key}}</span></li>
+</ul>
+</section>
+<section>
+<h2>Améliorations</h2>
+<ul>
+<li>{{line}} <span class="key">{{key}}</span></li>
+</ul>
+</section>
+<section>
+<h2>Corrections</h2>
+<ul>
+<li>{{line}} <span class="key">{{key}}</span></li>
+</ul>
+</section>
+<section>
+<h2>À tester</h2>
+<ol class="checks">
+<li>{{check}}</li>
+</ol>
+</section>
+</main>
+</body>
+</html>
